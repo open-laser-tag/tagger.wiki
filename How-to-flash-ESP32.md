@@ -11,8 +11,6 @@
 9. Press upload and wait until it tries to connect to ESP32
 10. Press Button IO0 on ESP32 board
 
-![](file:///home/hahn/cloud/tubcloud/Dokumente/Arduino/openLT/nodemcu_esp32_buttonio0.jpg)
-
 Done!
 
 ## with Visual Studio Code 
