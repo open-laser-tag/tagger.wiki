@@ -11,6 +11,8 @@
 9. Press upload and wait until it tries to connect to ESP32
 10. Press Button IO0 on ESP32 board
 
+![Button IO0 on ESP32 board](https://raw.githubusercontent.com/wiki/open-laser-tag/tagger/nodemcu_esp32_buttonio0.jpg)
+
 Done!
 
 ## with Visual Studio Code 
