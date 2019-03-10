@@ -10,6 +10,9 @@
 8. Choose board NodeMCU-32S
 9. Press upload and wait until it tries to connect to ESP32
 10. Press Button IO0 on ESP32 board
+
+file:///home/hahn/cloud/tubcloud/Dokumente/Arduino/openLT/nodemcu_esp32_buttonio0.jpg
+
 Done!
 
 ## with Visual Studio Code 
@@ -19,6 +22,7 @@ Done!
 4. open folder tagger_firmware in vscode
 5. choose file tagger_firmware.ino
 6. follow steps 7. to 10. from Arduino IDE, but in vscode
+
 Done!
 
 # with release binary
