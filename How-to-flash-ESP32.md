@@ -26,8 +26,8 @@ Done!
 Done!
 
 # with release binary
-Dependencies:
-* [esptool.py](https://github.com/espressif/esptool)
+1. install [esptool.py](https://github.com/espressif/esptool) with their instructions
+2. Download both .bin files from newest [release](https://github.com/open-laser-tag/tagger/releases/).
+3. Flash ESP with `esptool.py --chip esp32 --port /dev/ttyUSB0 write_flash 0x10000 tagger_firmware.ino.bin 0x8000 tagger_firmware.ino.partitions.bin` (+ press Button IO0)
 
-1. Download newest .bin file from [releases](https://github.com/open-laser-tag/tagger/releases/).
-2. Flash ESP with ``
+Done!
