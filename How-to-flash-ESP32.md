@@ -6,10 +6,11 @@
 4. change directory `cd tagger`
 5. type `make` or `./update_git_hash.sh`
 6. open tagger_firmware/tagger_firmware.ino in Arduino ide
-7. Choose correct Port e.g. `/dev/ttyUSB0`
-8. Choose board NodeMCU-32S
-9. Press upload and wait until it tries to connect to ESP32
-10. Press Button IO0 on ESP32 board
+7. connect ESP32 with USB to your computer
+8. Choose correct Port e.g. `/dev/ttyUSB0`
+9. Choose board NodeMCU-32S
+10. Press upload and wait until it tries to connect to ESP32
+11. Press Button IO0 on ESP32 board
 
 ![Button IO0 on ESP32 board](https://raw.githubusercontent.com/wiki/open-laser-tag/tagger/nodemcu_esp32_buttonio0.jpg)
 
@@ -21,7 +22,7 @@ Done!
 3. install Arduino extension [vscode-arduino](https://marketplace.visualstudio.com/items?itemName=vsciot-vscode.vscode-arduino)
 4. open folder tagger_firmware in vscode
 5. choose file tagger_firmware.ino
-6. follow steps 7. to 10. from Arduino IDE, but in vscode
+6. follow steps 7. to 11. from Arduino IDE, but in vscode
 
 Done!
 
