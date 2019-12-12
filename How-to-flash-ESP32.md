@@ -8,7 +8,7 @@
 6. open tagger_firmware/tagger_firmware.ino in Arduino ide
 7. connect ESP32 with USB to your computer
 8. Choose correct Port e.g. `/dev/ttyUSB0`
-9. Choose board NodeMCU-32S
+9. Choose board ESP32 Dev Module
 10. Press upload and wait until it tries to connect to ESP32
 11. Press Button IO0 on ESP32 board
 
